@@ -1,0 +1,15 @@
+
+{
+    "adminProjectUpdates": {
+        "before": {
+            "src": "https://picsum.photos/seed/classroom-old/600/400",
+            "alt": "An old, dilapidated classroom before renovation.",
+            "hint": "old classroom"
+        },
+        "after": {
+            "src": "https://picsum.photos/seed/classroom-new/600/400",
+            "alt": "A newly constructed and bright classroom.",
+            "hint": "new classroom"
+        }
+    }
+}
